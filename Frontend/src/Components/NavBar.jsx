@@ -44,7 +44,7 @@ export const NavBar = () => {
           {/* Brand Name: Indigo Color for Premium Corporate Look */}
           <div className="text-lg font-bold tracking-tight text-gray-900 select-none">
             <NavLink to={"/"}>
-              Kharcha<span className="text-indigo-600">Pani</span>
+              Expense<span className="text-indigo-600">Tracker</span>
             </NavLink>
           </div>
         </div>
